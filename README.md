@@ -80,9 +80,9 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Apra Authentication](https://apis.io/security/apra/apra-authentication/)
-- [Apra Domain Security](https://apis.io/security/apra/apra-domain-security/)
-- [Apra Vulnerability Disclosure](https://apis.io/security/apra/apra-vulnerability-disclosure/)
+- [APRA Authentication](https://apis.io/security/apra/apra-authentication/)
+- [APRA Domain Security](https://apis.io/security/apra/apra-domain-security/)
+- [APRA Vulnerability Disclosure](https://apis.io/security/apra/apra-vulnerability-disclosure/)
 
 ## Where to find this API
 
@@ -101,7 +101,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 30.9** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 30.9** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -135,6 +135,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
 
 **Regulatory alignment 31.6** — Insurance
 
